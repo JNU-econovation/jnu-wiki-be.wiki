@@ -5,10 +5,11 @@
 ### User
 
 + 닉네임 중복 검사 API SPEC
-+ 로그인 API SPEC
++ [로그인 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/74)
 + 회원가입 API SPEC
 + 유저 정보 조회 API SPEC
 + 유저 정보 변경 API SPEC
++ [AccessToken 재발급 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/75)
 
 ### Docs
 

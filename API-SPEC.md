@@ -5,7 +5,7 @@
 ### User
 
 + [로그인 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/74)
-+ 회원가입 API SPEC
++ [회원가입 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/93)
 + [유저 정보 조회 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/78)
 + [유저 닉네임 변경 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/79)
 + [유저 비밀번호 변경 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/80)

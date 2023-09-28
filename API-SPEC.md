@@ -4,12 +4,19 @@
 
 ### User
 
-+ 닉네임 중복 검사 API SPEC
 + [로그인 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/74)
 + 회원가입 API SPEC
-+ 유저 정보 조회 API SPEC
-+ 유저 정보 변경 API SPEC
++ [유저 정보 조회 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/78)
++ [유저 닉네임 변경 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/79)
++ [유저 비밀번호 변경 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/80)
 + [AccessToken 재발급 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/75)
++ [내가 스크랩한 글 조회 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/81)
++ [닉네임 중복 검사 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/82)
++ [이메일 검증 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/83)
+
+### Scrap
+- [스크랩 등록 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/91)
+- [스크랩 취소 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/92)
 
 ### Docs
 
@@ -26,10 +33,10 @@
 
 ### Admin
 
-- 정보 수정 요청 리스트 조회 API SPEC
-- 새 장소 신청 요청 리스트 조회 API SPEC
-- 정보 수정 요청 상세 조회 API SPEC
-- 새 장소 신청 요청 상세 조회 API SPEC
-- 문서 생성 요청 승락 생성 API SPEC
-- 문서 수정 요청 승락 API SPEC
-- 문서 요청 반려 API SPEC
+- [정보 수정 요청 리스트 조회 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/84)
+- [새 장소 신청 요청 리스트 조회 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/85)
+- [정보 수정 요청 상세 조회 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/86)
+- [새 문서 신청 요청 상세 조회 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/87)
+- [문서 생성 요청 승락 생성 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/88)
+- [문서 수정 요청 승락 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/89)
+- [문서 요청 반려 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/90)

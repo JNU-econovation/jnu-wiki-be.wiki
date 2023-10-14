@@ -28,7 +28,7 @@
 ### Request
 
 - [문서 기본정보 생성 요청 작성 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/102)
-- 문서 기본정보 수정 요청 작성 API SPEC
+- [문서 기본정보 수정 요청 작성 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/103)
 
 ### Admin
 

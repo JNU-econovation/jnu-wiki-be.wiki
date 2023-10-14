@@ -22,7 +22,7 @@
 
 - [문서 리스트 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/98)
 - [문서 내용 작성 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/99)
-- 문서 보기 API SPEC
+- [문서 보기 API SPEC](https://github.com/JNU-econovation/jnu-wiki-be/issues/100)
 - 문서 내용 수정 API SPEC
 - 문서 생성 API SPEC
 
